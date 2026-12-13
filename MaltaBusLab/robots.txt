@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Run prepare-site.py with the final website address to add the sitemap URL.

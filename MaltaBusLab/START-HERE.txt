@@ -1,0 +1,8 @@
+MALTA BUS LAB — PUBLIC WEBSITE
+
+This version requires the separately deployed Cloudflare Worker.
+Set its HTTPS address in assets/api-config.js before publishing.
+Upload only the contents of this public website folder to GitHub Pages.
+Do not upload the private Worker source or the complete setup bundle.
+The previous offline version contains the algorithms and must remain private.
+No Google API key is required.
