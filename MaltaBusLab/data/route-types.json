@@ -1,0 +1,1198 @@
+{
+  "source": "Malta Public Transport public route/service pages, checked 4 November 2026",
+  "note": "Direct exemptions are explicitly verified. Unverified types use the standard 1km area-coverage rule. Every present stop must be within 1km straight-line of any retained stop, irrespective of sequence. This is a Malta Bus Lab planning assumption, not an official walking-access standard.",
+  "routes": {
+    "74": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "92": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "209": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "403": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "81": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "330": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "42": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N120": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "307": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "226": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "323": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "309": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "211": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "150": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "206": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "223": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "95": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "401": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "121": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N62": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "82B": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "82": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "94": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "TD13": {
+      "type": "direct",
+      "label": "Direct / limited-stop",
+      "sourceURL": "https://www.publictransport.com.mt/other-services/talinja-direct/",
+      "checked": "2026-11-04",
+      "classificationNote": "Verified Direct service; 1km area-coverage rule exempt.",
+      "maxCoverageDistanceMetres": null
+    },
+    "221": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "303": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N71": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "119": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "106": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N91": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "35": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "91": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "225": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "1": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "402": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "409": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "83": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "TD4": {
+      "type": "direct",
+      "label": "Direct / limited-stop",
+      "sourceURL": "https://www.publictransport.com.mt/other-services/airport-direct/",
+      "checked": "2026-11-04",
+      "classificationNote": "Verified Direct service; 1km area-coverage rule exempt.",
+      "maxCoverageDistanceMetres": null
+    },
+    "82A": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "21": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "212": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "260": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "301": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "201": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "204": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "110": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "181": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "186": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "410": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "49": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "X300": {
+      "type": "unverified",
+      "label": "Service type unverified",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Standard 1km planning cap applies; X-prefixed unverified services are not automatically treated as express.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "TD3": {
+      "type": "direct",
+      "label": "Direct / limited-stop",
+      "sourceURL": "https://www.publictransport.com.mt/other-services/airport-direct/",
+      "checked": "2026-11-04",
+      "classificationNote": "Verified Direct service; 1km area-coverage rule exempt.",
+      "maxCoverageDistanceMetres": null
+    },
+    "41": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "313": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "4": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "2": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N212": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "54": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "56": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N48": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "64": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "210": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "191": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "58": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "13": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "16": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "203": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "31A": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "72": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "25": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "103": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "73": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "120": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "233": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "45": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "53": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "TD10": {
+      "type": "direct",
+      "label": "Direct / limited-stop",
+      "sourceURL": "https://www.publictransport.com.mt/other-services/talinja-direct/",
+      "checked": "2026-11-04",
+      "classificationNote": "Verified Direct service; 1km area-coverage rule exempt.",
+      "maxCoverageDistanceMetres": null
+    },
+    "130": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "302": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "311": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "109": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "X1A": {
+      "type": "unverified",
+      "label": "Service type unverified",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Standard 1km planning cap applies; X-prefixed unverified services are not automatically treated as express.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "109A": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "182": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "250": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "48": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "15": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "50": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "407": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "308": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "X299": {
+      "type": "unverified",
+      "label": "Service type unverified",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Standard 1km planning cap applies; X-prefixed unverified services are not automatically treated as express.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "88": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "207": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "214": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "406": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "135": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "306": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "238": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "93": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "13A": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "24": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "213": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "205": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N3": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "TD5": {
+      "type": "direct",
+      "label": "Direct / limited-stop",
+      "sourceURL": "https://www.publictransport.com.mt/other-services/airport-direct/",
+      "checked": "2026-11-04",
+      "classificationNote": "Verified Direct service; 1km area-coverage rule exempt.",
+      "maxCoverageDistanceMetres": null
+    },
+    "85": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N52": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N82": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "47": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "310": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "22": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "124": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "322": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "46": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "51": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "202": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "58A": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "305": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "3": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "122": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "62": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "208": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "80": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "405": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "61": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "52": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "117": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "300": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N301": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "84": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "44": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "280": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "14": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N11": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "N13": {
+      "type": "night",
+      "label": "Night service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "404": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "101": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "TD1": {
+      "type": "direct",
+      "label": "Direct / limited-stop",
+      "sourceURL": "https://www.publictransport.com.mt/other-services/airport-direct/",
+      "checked": "2026-11-04",
+      "classificationNote": "Verified Direct service; 1km area-coverage rule exempt.",
+      "maxCoverageDistanceMetres": null
+    },
+    "133": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "TD2": {
+      "type": "direct",
+      "label": "Direct / limited-stop",
+      "sourceURL": "https://www.publictransport.com.mt/other-services/airport-direct/",
+      "checked": "2026-11-04",
+      "classificationNote": "Verified Direct service; 1km area-coverage rule exempt.",
+      "maxCoverageDistanceMetres": null
+    },
+    "32": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "63": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "90": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "222": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "31": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "312": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "43": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "71": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    },
+    "218": {
+      "type": "regular",
+      "label": "Regular service",
+      "sourceURL": "https://www.publictransport.com.mt/routes-timetables-view-all-routes/",
+      "checked": "2026-11-04",
+      "classificationNote": "Regular/night planning cap, not an operator walking-access standard.",
+      "maxCoverageDistanceMetres": 1000
+    }
+  }
+}

@@ -1,0 +1,669 @@
+{
+  "rule": "An intersection qualifies only when at least three distinct stop numbers share the same base name. Duplicated stop records and suffixes such as 2A do not create an extra number. Route counts do not qualify intersections. The nearest original route stop within 150m straight-line of the group centre is mandatory.",
+  "radiusMetres": 150,
+  "method": "numbered-stop-name-groups-v1",
+  "source": "Malta Bus Lab published stop snapshot; numbered-name grouping, 7 November 2026",
+  "sourceSha256": "86fec4ba7ee92a4fe80634bd1ebf1475a50f2af54134bd867923124f990b1666",
+  "status": "21 numbered-name groups; no route-overlap candidates retained.",
+  "limitations": [
+    "The centre is the mean coordinate of located member stops, not a surveyed road junction.",
+    "Matching names are a user-defined planning rule; they do not verify crossing roads or pedestrian access.",
+    "Three distinct numbers need not be consecutive. Letter suffixes do not count as additional numbers.",
+    "Route counts are informational only, not an eligibility condition."
+  ],
+  "areas": [
+    {
+      "id": "Nccc9ff052a",
+      "name": "Airport",
+      "lat": 35.8491911,
+      "lng": 14.496239975,
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "stopNames": [
+        "Airport 1",
+        "Airport 1A",
+        "Airport 2",
+        "Airport 3"
+      ],
+      "stopIds": [
+        "2550",
+        "2551",
+        "2552",
+        "6438"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 13
+    },
+    {
+      "id": "N7db382a0be",
+      "name": "Birkirkara",
+      "lat": 35.89529223333333,
+      "lng": 14.465214266666665,
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "stopNames": [
+        "Birkirkara 1",
+        "Birkirkara 2",
+        "Birkirkara 3"
+      ],
+      "stopIds": [
+        "2558",
+        "6185",
+        "6186"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 5
+    },
+    {
+      "id": "Na4fca6431e",
+      "name": "Blata L-Bajda",
+      "lat": 35.886858024999995,
+      "lng": 14.496675425,
+      "numbers": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "stopNames": [
+        "Blata L-Bajda 1",
+        "Blata L-Bajda 3",
+        "Blata L-Bajda 4",
+        "Blata L-Bajda 5"
+      ],
+      "stopIds": [
+        "1293",
+        "210",
+        "428",
+        "474"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 42
+    },
+    {
+      "id": "N8f8f6d481b",
+      "name": "Bombi",
+      "lat": 35.889867942857144,
+      "lng": 14.500733042857144,
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stopNames": [
+        "Bombi 1",
+        "Bombi 2",
+        "Bombi 2A",
+        "Bombi 3",
+        "Bombi 3A",
+        "Bombi 4",
+        "Bombi 4A"
+      ],
+      "stopIds": [
+        "1060",
+        "1292",
+        "211",
+        "6148",
+        "6149",
+        "6150",
+        "902"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 74
+    },
+    {
+      "id": "Nb2aacc5ebe",
+      "name": "Bugibba Bay",
+      "lat": 35.9545307875,
+      "lng": 14.4195329625,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "stopNames": [
+        "Bugibba Bay 1",
+        "Bugibba Bay 2",
+        "Bugibba Bay 3",
+        "Bugibba Bay 4",
+        "Bugibba Bay 5",
+        "Bugibba Bay 6",
+        "Bugibba Bay 7",
+        "Bugibba bay 8"
+      ],
+      "stopIds": [
+        "2339",
+        "2527",
+        "2528",
+        "2529",
+        "2530",
+        "2531",
+        "3531",
+        "3532"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 18
+    },
+    {
+      "id": "Nfc60eafab5",
+      "name": "Buzugrilla",
+      "lat": 35.8838535,
+      "lng": 14.391405666666666,
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "stopNames": [
+        "Buzugrilla 1",
+        "Buzugrilla 2",
+        "Buzugrilla 3"
+      ],
+      "stopIds": [
+        "1321",
+        "136",
+        "160"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 7
+    },
+    {
+      "id": "Nd320bc858d",
+      "name": "Deheb",
+      "lat": 35.84864018333333,
+      "lng": 14.52528605,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stopNames": [
+        "Deheb 1",
+        "Deheb 2",
+        "Deheb 3",
+        "Deheb 4",
+        "Deheb 5",
+        "Deheb 6"
+      ],
+      "stopIds": [
+        "2549",
+        "3210",
+        "370",
+        "371",
+        "387",
+        "388"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 12
+    },
+    {
+      "id": "Na1c70f3b40",
+      "name": "Ferries",
+      "lat": 35.90889878,
+      "lng": 14.50420972,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "stopNames": [
+        "Ferries 1",
+        "Ferries 2",
+        "Ferries 3",
+        "Ferries 4",
+        "Ferries 5"
+      ],
+      "stopIds": [
+        "2575",
+        "2578",
+        "2579",
+        "2580",
+        "2581"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 18
+    },
+    {
+      "id": "Nef72037b84",
+      "name": "Fleur de Lys",
+      "lat": 35.890265875,
+      "lng": 14.472549025,
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stopNames": [
+        "Fleur de Lys 1",
+        "Fleur de Lys 2",
+        "Fleur de Lys 3",
+        "Fleur de Lys 4"
+      ],
+      "stopIds": [
+        "1303",
+        "202",
+        "2560",
+        "5642"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 9
+    },
+    {
+      "id": "Nd0c1a9d728",
+      "name": "Marsa Park & Ride",
+      "lat": 35.87834756666667,
+      "lng": 14.484120833333334,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stopNames": [
+        "Marsa Park & Ride 1",
+        "Marsa Park & Ride 2",
+        "Marsa Park & Ride 3",
+        "Marsa Park & Ride 4",
+        "Marsa Park & Ride 5",
+        "Marsa Park & Ride 6"
+      ],
+      "stopIds": [
+        "2544",
+        "2545",
+        "2546",
+        "3545",
+        "3546",
+        "4545"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 24
+    },
+    {
+      "id": "N3825aa1d5f",
+      "name": "Pembroke Park & Ride",
+      "lat": 35.92368925,
+      "lng": 14.47811555,
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stopNames": [
+        "Pembroke Park & Ride 1",
+        "Pembroke Park & Ride 2",
+        "Pembroke Park & Ride 3",
+        "Pembroke Park & Ride 4"
+      ],
+      "stopIds": [
+        "1034",
+        "2547",
+        "3547",
+        "929"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 20
+    },
+    {
+      "id": "Nc0d841900e",
+      "name": "Qroqq",
+      "lat": 35.89989146,
+      "lng": 14.48445016,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "stopNames": [
+        "Qroqq 1",
+        "Qroqq 2",
+        "Qroqq 3",
+        "Qroqq 4",
+        "Qroqq 5"
+      ],
+      "stopIds": [
+        "1181",
+        "1182",
+        "2595",
+        "3183",
+        "6233"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 33
+    },
+    {
+      "id": "Nf5a8e4f493",
+      "name": "Rabat",
+      "lat": 35.884550825,
+      "lng": 14.4014965,
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stopNames": [
+        "Rabat 1",
+        "Rabat 2",
+        "Rabat 3",
+        "Rabat 4"
+      ],
+      "stopIds": [
+        "2567",
+        "2568",
+        "2569",
+        "2570"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 17
+    },
+    {
+      "id": "N5795f392aa",
+      "name": "Rotunda",
+      "lat": 35.90966755,
+      "lng": 14.425469025,
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stopNames": [
+        "Rotunda 1",
+        "Rotunda 2",
+        "Rotunda 3",
+        "Rotunda 4"
+      ],
+      "stopIds": [
+        "2562",
+        "2563",
+        "2564",
+        "2565"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 16
+    },
+    {
+      "id": "Nd5d83e0467",
+      "name": "Sptar",
+      "lat": 35.901825300000006,
+      "lng": 14.4755639,
+      "numbers": [
+        1,
+        2,
+        3
+      ],
+      "stopNames": [
+        "Sptar 1",
+        "Sptar 2",
+        "Sptar 3"
+      ],
+      "stopIds": [
+        "1177",
+        "6331",
+        "6332"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 35
+    },
+    {
+      "id": "N30c0efdec9",
+      "name": "Technopark",
+      "lat": 35.905404233333336,
+      "lng": 14.438000699999998,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stopNames": [
+        "Technopark 1",
+        "Technopark 2",
+        "Technopark 3",
+        "Technopark 4",
+        "Technopark 5",
+        "Technopark 6"
+      ],
+      "stopIds": [
+        "2533",
+        "2534",
+        "2537",
+        "2538",
+        "2540",
+        "6020"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 16
+    },
+    {
+      "id": "N39ebc61624",
+      "name": "Universita",
+      "lat": 35.90130705,
+      "lng": 14.4800297,
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stopNames": [
+        "Universita 1",
+        "Universita 2",
+        "Universita 3",
+        "Universita 4"
+      ],
+      "stopIds": [
+        "1179",
+        "1187",
+        "6146",
+        "6147"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 34
+    },
+    {
+      "id": "Nd87405bd10",
+      "name": "Valletta A",
+      "lat": 35.89470676,
+      "lng": 14.508644533333333,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "stopNames": [
+        "Valletta A1",
+        "Valletta A10",
+        "Valletta A11",
+        "Valletta A12",
+        "Valletta A13",
+        "Valletta A14",
+        "Valletta A15",
+        "Valletta A2",
+        "Valletta A3",
+        "Valletta A4",
+        "Valletta A5",
+        "Valletta A6",
+        "Valletta A7",
+        "Valletta A8",
+        "Valletta A9"
+      ],
+      "stopIds": [
+        "3001",
+        "3002",
+        "3003",
+        "3004",
+        "3005",
+        "3006",
+        "3007",
+        "3008",
+        "3009",
+        "3010",
+        "3011",
+        "3012",
+        "3013",
+        "3014",
+        "3015"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 41
+    },
+    {
+      "id": "Nb42e582cbc",
+      "name": "Valletta B",
+      "lat": 35.8942377,
+      "lng": 14.5096825875,
+      "numbers": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "stopNames": [
+        "Valletta B1",
+        "Valletta B3",
+        "Valletta B4",
+        "Valletta B5",
+        "Valletta B6",
+        "Valletta B7",
+        "Valletta B8"
+      ],
+      "stopIds": [
+        "3019",
+        "6305",
+        "6306",
+        "6307",
+        "6308",
+        "6309",
+        "6310",
+        "6436"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 22
+    },
+    {
+      "id": "N961650bba2",
+      "name": "Valletta C",
+      "lat": 35.894059,
+      "lng": 14.509751200000002,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "stopNames": [
+        "Valletta C1",
+        "Valletta C2",
+        "Valletta C3",
+        "Valletta C4",
+        "Valletta C5",
+        "Valletta C6"
+      ],
+      "stopIds": [
+        "6311",
+        "6312",
+        "6313",
+        "6314",
+        "6315",
+        "6316"
+      ],
+      "unlocatedStopIds": [],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 12
+    },
+    {
+      "id": "N065fdf7b51",
+      "name": "Victoria Bay",
+      "lat": 36.043031975,
+      "lng": 14.24136825,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "stopNames": [
+        "Victoria Bay 1",
+        "Victoria Bay 2",
+        "Victoria Bay 3",
+        "Victoria Bay 4",
+        "Victoria Bay 5"
+      ],
+      "stopIds": [
+        "2515",
+        "2516",
+        "2517",
+        "2518",
+        "2519"
+      ],
+      "unlocatedStopIds": [
+        "2516"
+      ],
+      "qualification": "three-or-more-distinct-stop-numbers",
+      "routeCount": 15
+    }
+  ]
+}
