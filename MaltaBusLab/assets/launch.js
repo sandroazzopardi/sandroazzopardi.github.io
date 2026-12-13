@@ -1,0 +1,2 @@
+ 'use strict';
+(()=>{window.getObservation=()=>null;window.restoreObservation=()=>{};window.mountObservation=()=>{};window.formatObservation=v=>v&&Number.isFinite(Date.parse(v))?new Date(v).toLocaleDateString('en-GB',{timeZone:'Europe/Malta',weekday:'long',day:'numeric',month:'long',year:'numeric'})+' at '+new Date(v).toLocaleTimeString('en-GB',{timeZone:'Europe/Malta',hour:'2-digit',minute:'2-digit',hour12:false}):'Not recorded';window.observationLine=()=> 'Google Maps opening times are recorded beside each section below. Driving times are entered manually.';})();

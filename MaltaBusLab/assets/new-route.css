@@ -1,0 +1,54 @@
+.new-toolbar{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.new-toolbar label{font-size:14px}.new-map-panel{padding:14px 0}.new-map-head{display:flex;align-items:end;gap:16px;flex-wrap:wrap;padding:0 20px 12px}.new-map-head label{font-size:14px;flex:1;min-width:220px}.new-map-head p{flex:1;font-size:14px;margin:0;min-width:220px}#newRouteMap{height:61vh;min-height:360px;max-height:700px;background:#e9eee8}.new-map-panel .legend{padding:0 20px;font-size:13px}.stop-search-results{max-height:220px;overflow:auto;padding:0 20px 10px}.stop-search-results button{display:block;width:100%;text-align:left;font-size:14px;padding:7px 10px;margin:4px 0}#newStopList{padding:0;list-style:none;margin:0}#newStopList li{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--border)}#newStopList li>span{flex:1}#newStopList small{display:block;color:var(--muted)}#newStopList button{padding:4px 9px;font-size:14px}.new-notice{color:white;font-weight:650}.new-toolbar input,.new-toolbar select{padding:7px 10px}.trip-total-row{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:10px}.trip-total-row .total{font-size:28px;margin:0}#newCalculation .fields input{height:30px;width:78px;padding:3px 7px}#newCalculation .fields label{font-size:13px;gap:3px}.new-stop-popup button{margin:5px 3px 0 0;padding:5px 8px;font-size:13px}.new-stop-popup strong{display:block}
+
+.endpoint-marker span{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#d77821;border:2px solid #fff;box-shadow:0 1px 5px #17353566;color:#fff;font:bold 16px/1 system-ui,sans-serif;cursor:pointer}.endpoint-marker:focus-visible{outline:3px solid #e9ad20;border-radius:50%}
+
+.new-town-label{font-size:13px;font-weight:750;color:#43594f;text-shadow:0 0 3px white,1px 1px 2px white,-1px -1px 2px white;pointer-events:none}.new-town-label span{background:#f4f7f0b3;padding:0 3px;border-radius:3px}
+/* Use more of a laptop viewport for the map without pushing its lower edge off screen. */
+body:has(#newRouteMap) header{padding:12px 24px}
+body:has(#newRouteMap) main{padding-top:14px}
+body:has(#newRouteMap) h1{font-size:clamp(28px,3vw,38px);margin-bottom:12px}
+.new-toolbar{padding:12px 18px;margin-bottom:14px;gap:10px}
+.new-map-head{padding:0 18px 9px;gap:10px}
+.new-map-head label{gap:3px}
+.new-map-head input{padding:7px 10px}
+.new-map-head button{padding:8px 12px;font-size:15px}
+#newRouteMap{height:clamp(360px,calc(100dvh - 300px),760px);max-height:760px}
+.new-map-panel .legend{margin-top:7px;gap:8px 18px;font-size:12px}
+@media(max-width:760px){#newRouteMap{height:65dvh;min-height:360px}.new-toolbar{gap:8px}.new-map-head p{min-width:180px}}
+/* Keep the stop-search label beside its field. */
+.new-map-head>label{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.new-map-head>label input{flex:1;min-width:100px;width:100%}
+/* Give the route-building map a little more vertical space. */
+#newRouteMap{height:clamp(380px,calc(100dvh - 250px),800px);max-height:800px}
+@media(max-width:760px){#newRouteMap{height:70dvh;min-height:380px}}
+
+/* Screen map height is defined once in launch.css. */
+#newRouteMap{height:clamp(418px,calc(110dvh - 275px),880px);min-height:418px;max-height:880px}
+@media(max-width:760px){#newRouteMap{height:77dvh;min-height:418px}}
+
+/* Route setup and stop selection share one continuous panel. */
+.new-map-panel>.new-toolbar{padding:0 18px 12px;margin:0;gap:10px}
+
+.route-share-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0 12px}.share-dialog{border:0;border-radius:16px;padding:24px;max-width:580px;width:calc(100% - 40px);color:var(--ink,#173535)}.share-dialog::backdrop{background:#0008}.share-dialog input{width:100%;font-size:13px}.share-links{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.share-links a{display:inline-block;padding:8px 12px;border:1px solid #bbcfc7;border-radius:8px}.shared-date{color:white}.shared-route-view .new-toolbar,.shared-route-view .new-map-head,.shared-route-view #searchResults,.shared-route-view #newStopList button,.shared-route-view #newNotice,.shared-route-view .new-map-panel .legend span:last-child{display:none}.shared-route-view .new-map-panel{padding-top:0;overflow:hidden}.shared-route-view #newRouteMap{height:58vh;min-height:360px}.shared-route-view #newCalculation input{background:#f1f5f2}.shared-route-view .small.shared-explanation{margin-top:8px}
+
+.shared-route-view .new-map-panel .legend span:first-child,.shared-route-view #newCalculation+section>p.small{display:none}
+
+.share-links a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:650}.share-icon{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;color:#fff;font:700 21px/1 Arial,sans-serif}.share-icon-facebook{background:#1877f2}.share-icon-email{background:#526b67}.share-icon-whatsapp{background:#128c4b;border-radius:50%;font-size:19px}.share-icon-linkedin{background:#0a66c2;font-size:17px}
+
+.route-share-actions .direct-share{display:inline-flex;align-items:center;gap:7px;border:1px solid #bbcfc7;border-radius:8px;padding:7px 10px;text-decoration:none;font-size:14px}.route-share-actions #shareStatus{flex-basis:100%;font-size:13px}.route-share-actions{margin-top:14px}
+
+/* Keep each section's time beside its description. */
+#newCalculation .google-section-row{grid-template-columns:minmax(0,max-content) auto;justify-content:start;column-gap:18px}
+#newCalculation .google-section-row label{justify-content:flex-start}
+#newCalculation .google-section-row input[type=number]{width:72px}
+
+/* Brand marks with accessible names and compact, generous click targets. */
+.share-icon{width:30px;height:30px;border-radius:5px}.share-icon img{display:block;width:24px;height:24px;filter:brightness(0) invert(1)}.route-share-actions .direct-share,.share-links a:has(.share-icon){width:44px;height:44px;padding:6px;justify-content:center;box-sizing:border-box}.share-icon-whatsapp{background:#128c4b;border-radius:50%}
+
+@media print{@page{size:A4;margin:12mm}body.shared-route-view{background:white;font-size:12px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.shared-route-view header,.shared-route-view h1,.shared-route-view .shared-date{color:#173535}.shared-route-view main{padding:12px}.shared-route-view .route-share-actions,.shared-route-view .leaflet-control-zoom{display:none}.shared-route-view #newRouteMap{height:85mm;min-height:85mm}.shared-route-view .panel{padding:12px;margin-bottom:12px;border:1px solid #d6ddd5}.shared-route-view footer{color:#173535}.shared-route-view #newStopList li{break-inside:avoid}.shared-route-view details{display:block}.shared-route-view details>p{display:block}}
+
+@media print{.new-town-label{font-size:12px;color:#344d42;opacity:1!important}.new-town-label span{background:#f4f7f0dd;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+.map-step-prompt{background:#fff;border:2px solid #126958;border-radius:10px;box-shadow:0 2px 10px #17353530;padding:10px 14px;max-width:320px;color:#173535;font:14px/1.4 system-ui,sans-serif}.map-step-prompt strong{display:block;font-size:19px;color:#126958}.map-step-prompt span{display:block;margin-top:4px}.stop-role-menu{display:grid;gap:7px;min-width:190px}.stop-role-menu strong{margin-bottom:3px}.stop-role-menu button{text-align:left;padding:7px 10px;font-size:14px}@media(max-width:520px){.map-step-prompt{max-width:230px;padding:8px 10px}.map-step-prompt strong{font-size:17px}}@media print{.map-step-prompt{display:none}}
+
+@media print{.shared-route-view main{width:100%;max-width:100%;padding:0}.shared-route-view .panel{width:100%;max-width:100%;min-width:0}.shared-route-view #newRouteMap{width:100%!important;max-width:100%;break-inside:avoid}.shared-route-view .map-panel{break-inside:avoid}}

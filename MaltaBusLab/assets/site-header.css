@@ -1,0 +1,10 @@
+/* Shared site header: identical geometry on every page. */
+html{scrollbar-gutter:stable}
+body>header,body:has(#workspace)>header,body:has(#newRouteMap)>header{box-sizing:border-box;min-height:77px;padding:16px 24px;gap:20px;display:flex;align-items:center;justify-content:space-between;color:white}
+body>header a.brand{display:inline-flex;align-items:center;gap:10px;flex:none;margin:0;padding:0;color:white;font-size:17px;line-height:1.5;font-weight:800;letter-spacing:-.5px;white-space:nowrap}
+body>header a.brand .mbl-logo{display:block;flex:none;width:38px;height:38px}
+@media(max-width:520px){body>header,body:has(#workspace)>header,body:has(#newRouteMap)>header{padding:14px 16px;gap:10px;flex-wrap:wrap}body>header a.brand{font-size:15px}body>header a.brand .mbl-logo{width:30px;height:30px}}
+
+/* One-line connection wordmark, shared by every page. */
+body>header a.brand .mbl-wordmark{display:block;width:275.091px;height:auto;max-width:100%;flex:none}
+@media(max-width:520px){body>header a.brand .mbl-wordmark{width:min(248.47px,calc(100vw - 32px));height:auto}}
